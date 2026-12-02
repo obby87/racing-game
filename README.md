@@ -1,8 +1,13 @@
 # Ember Ridge Grand Prix
 
+[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/obby87/racing-game/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/obby87/racing-game/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+
 A complete, original top-down circuit racer that runs offline in a desktop
 browser from static files — built for the make.fun bounty
-**“Make the best racing game”** (`best-racing-game-20261202-2000`).
+[“Make the best racing game”](https://make.fun/bounty/best-racing-game-20261202-2000)
+(`best-racing-game-20261202-2000`).
 
 ## Play
 
@@ -58,6 +63,12 @@ The shots are staged by driving the real game: `game/index.html?shot=grid`,
 `?shot=race`, `?shot=hairpin`, `?shot=finish`. A headless self-check is at
 `game/index.html?selftest=1` — it drives the field with the AI for three
 laps and reports whether laps, positions and rendering behave.
+
+## Entry
+
+This repository is an entry for the make.fun bounty
+[best-racing-game-20261202-2000](https://make.fun/bounty/best-racing-game-20261202-2000)
+("Make the best racing game").
 
 ## License
 
